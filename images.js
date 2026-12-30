@@ -63,30 +63,30 @@ export const images = {
     "changes": "缩小尺寸；页面内可能裁切展示，点击可看完整图"
   },
   "taipa": {
-    "file": "assets/taipa.jpg",
-    "author": "EKUSHI",
-    "license": "CC0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Casas%20-%20Museu%20da%20Taipa.JPG",
-    "title": "Casas - Museu da Taipa.JPG",
+    "file": "assets/taipa-facade.jpg",
+    "author": "Yumeto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20260809%20Casas%E2%80%93Museu%20da%20Taipa.jpg",
+    "title": "20260809 Casas–Museu da Taipa.jpg",
     "changes": "缩小尺寸；页面内可能裁切展示，点击可看完整图"
   },
   "paris": {
-    "file": "assets/paris.jpg",
-    "author": "Ngchikit",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:The%20Parisian%20Macao.jpg",
-    "title": "The Parisian Macao.jpg",
+    "file": "assets/paris-tower.jpg",
+    "author": "lumoplank",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Macao%2C%20Part%20III%20-%20Macau8680.jpg",
+    "title": "Macao, Part III - Macau8680.jpg",
     "changes": "缩小尺寸；页面内可能裁切展示，点击可看完整图"
   },
   "london": {
-    "file": "assets/london.jpg",
-    "author": "Hugo F.H.C",
+    "file": "assets/london-clock.jpg",
+    "author": "任晏延",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:THE%20LONDONER%20MACAU%201.jpg",
-    "title": "THE LONDONER MACAU 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Big%20ben%20Macao.jpg",
+    "title": "Big ben Macao.jpg",
     "changes": "缩小尺寸；页面内可能裁切展示，点击可看完整图"
   },
   "ocean": {
