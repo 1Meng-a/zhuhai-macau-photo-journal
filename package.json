@@ -1,0 +1,10 @@
+{
+  "name": "zhuhai-macau-photo-journal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node preview.mjs",
+    "check": "node --check app.js && node --check data.js && node --check images.js && node --check preview.mjs"
+  }
+}
