@@ -1,10 +1,10 @@
 {
   "name": "zhuhai-macau-photo-journal",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "scripts": {
     "start": "node preview.mjs",
-    "check": "node --check app.js && node --check data.js && node --check images.js && node --check preview.mjs"
+    "check": "node --check app.js && node --check data.js && node --check photo-catalog.js && node --check macau-photos.js && node --check zhuhai-photos.js && node --check photo-sizes.js && node --check route-map.js && node --check route-plans.js && node --check preview.mjs"
   }
 }
